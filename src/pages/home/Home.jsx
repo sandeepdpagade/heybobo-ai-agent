@@ -3,7 +3,7 @@ import Sidebar from "../../components/Sidebar";
 import ChatWindow from "./components/ChatWindow";
 
 const Home = () => {
-  const [isSidebarOpen, setIsSidebarOpen] = useState(false); h
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   const toggleSidebar = () => {
     setIsSidebarOpen(!isSidebarOpen);
